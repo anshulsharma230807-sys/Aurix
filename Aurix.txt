@@ -1,0 +1,39 @@
+JARVIS
+│
+├── jarvis.py
+│
+├── core
+│   │
+│   ├── __init__.py
+│   ├── voice.py
+│   ├── brain.py
+│   └── context.py
+│
+├── desktop
+│   ├── __init__.py
+│   ├── apps.py
+│   ├── system.py
+│   ├── keyboard.py
+│   └── mouse.py
+│
+├── browser
+│   ├── __init__.py
+│   ├── browser.py
+│   └── search.py
+│
+├── files
+│   ├── __init__.py
+│   ├── explorer.py
+│   └── storage.py
+│
+├── tasks
+│   ├── __init__.py
+│   └── todo.py
+│
+├── config
+│   ├── __init__.py
+│   └── settings.py
+│
+├── data
+│
+└── logs
