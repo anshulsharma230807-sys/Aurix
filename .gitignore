@@ -1,16 +1,31 @@
-# Secrets and local environment
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Python generated files
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-*.egg-info/
-.venv/
-venv/
+# IDE
+.vscode/
+.idea/
 
-# Local runtime output
-logs/*.log
+# Logs
+logs/
+*.log
+
+# Temporary files
+temp/
+*.tmp
+
+# Operating system
+.DS_Store
+Thumbs.db
